@@ -4,89 +4,229 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CoachPitch | Electronic Pitch Communication</title>
-  <meta name="description" content="CoachPitch helps coaches send pitch signals from phone to watch with a modern workflow built for softball and baseball teams." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <meta name="description" content="CoachPitch helps baseball and softball coaches send pitch calls and quick signals from phone to smartwatch over Bluetooth or live Cloud Sessions." />
+  <meta name="theme-color" content="#04180f" />
+  <meta name="apple-itunes-app" content="app-id=6759991313" />
+  <meta property="og:title" content="CoachPitch | Electronic Pitch Communication" />
+  <meta property="og:description" content="Call pitches discreetly from iPhone or Android to Apple Watch and Wear OS — directly over Bluetooth or live across up to 16 watches with Cloud Sessions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://coachpitch.app/" />
+  <meta property="og:image" content="assets/icon_ios-marketing_1024pt@1x.png" />
+  <link rel="icon" type="image/png" href="assets/icon_watch_108pt@2x.png" />
+  <link rel="apple-touch-icon" href="assets/icon_ios-marketing_1024pt@1x.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-<meta name="apple-itunes-app" content="app-id=6759991313">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <div class="site-shell">
+    <!-- HEADER -->
     <header class="topbar">
       <div class="container nav-row">
         <a class="brand" href="index.html" aria-label="CoachPitch home">
           <span class="brand-mark">
-            <img src="assets/icon_ios-marketing_1024pt@1x.png" alt="" />
+            <img src="assets/icon_ios-marketing_1024pt@1x.png" alt="" width="40" height="40" />
           </span>
           <span class="brand-text-wrap">
             <span class="brand-text">CoachPitch</span>
+            <span class="brand-subtext">Pitch Signaling</span>
           </span>
         </a>
 
         <nav class="nav-links" aria-label="Primary navigation">
           <a href="#features">Features</a>
+          <a class="nav-cloud" href="#cloud-sessions">Cloud Sessions</a>
           <a href="#how-it-works">How it works</a>
           <a href="#screenshots">Screenshots</a>
           <a href="faq.html">FAQ</a>
           <a href="privacy.html">Privacy</a>
         </nav>
 
+        <div class="nav-actions">
+          <a class="nav-cta" href="#download">
+            Get the app
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </a>
+          <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+            <span class="nav-toggle-bars" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
       </div>
     </header>
 
-    <main>
-      <section class="hero-section">
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+      <div class="mobile-menu-links">
+        <a href="#features">Features</a>
+        <a href="#cloud-sessions">Cloud Sessions</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="faq.html">FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div class="mobile-menu-stores">
+        <a class="store-badge" href="https://apps.apple.com/us/app/coachpitch/id6759991313" target="_blank" rel="noopener noreferrer">
+          <span class="store-badge-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.02 1.09.08 2.21-.54 2.88-1.36"/></svg>
+          </span>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">Download on the</span>
+            <span class="store-badge-name">App Store</span>
+          </span>
+        </a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.stoxball.coachpitch" target="_blank" rel="noopener noreferrer">
+          <span class="store-badge-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.02 1.02 0 0 1-.61-.933V2.747c0-.39.222-.74.61-.933zm11.24 11.24l2.466 2.466-10.975 6.245 8.51-8.71zm3.437-3.436l2.63 1.496c.62.353.62 1.42 0 1.773l-2.63 1.496-2.707-2.707 2.707-2.058zM6.342 2.235l10.975 6.245-2.466 2.466-8.51-8.71z"/></svg>
+          </span>
+          <span class="store-badge-text">
+            <span class="store-badge-kicker">Get it on</span>
+            <span class="store-badge-name">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-bg-diamond" aria-hidden="true">
+          <svg viewBox="0 0 600 600" fill="none">
+            <rect x="130" y="130" width="340" height="340" transform="rotate(45 300 300)" stroke="rgba(30,255,105,0.22)" stroke-width="1.2"/>
+            <rect x="175" y="175" width="250" height="250" transform="rotate(45 300 300)" stroke="rgba(30,255,105,0.34)" stroke-width="1.4"/>
+            <rect x="220" y="220" width="160" height="160" transform="rotate(45 300 300)" stroke="rgba(98,217,255,0.26)" stroke-width="1.2"/>
+            <circle cx="300" cy="300" r="245" stroke="rgba(137,247,182,0.09)" stroke-width="1" stroke-dasharray="6 10"/>
+            <circle cx="300" cy="300" r="185" stroke="rgba(137,247,182,0.1)" stroke-width="1"/>
+            <polygon points="300,470 310,480 300,492 290,480" fill="rgba(30,255,105,0.45)"/>
+            <rect x="294" y="114" width="12" height="12" transform="rotate(45 300 120)" fill="rgba(30,255,105,0.35)"/>
+            <rect x="474" y="294" width="12" height="12" transform="rotate(45 480 300)" fill="rgba(30,255,105,0.35)"/>
+            <rect x="114" y="294" width="12" height="12" transform="rotate(45 120 300)" fill="rgba(30,255,105,0.35)"/>
+          </svg>
+        </div>
+
         <div class="container hero-grid">
           <div class="hero-copy">
-            <h1>Signals. Simplified.</h1>
-            <p class="hero-text">
-              CoachPitch helps coaches call pitches reliably, faster, and more discreetly with paired smartwatch support.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="faq.html">FAQ</a>
-              <a class="button button-secondary" href="#how-it-works">See how it works</a>
-
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Baseball &amp; Softball · iOS &amp; Android
             </div>
-            <div class="hero-badges">
-              <div class="mini-card">
+            <h1>Signals.<br /><span class="accent-word">Simplified.</span></h1>
+            <p class="hero-lead">
+              CoachPitch helps coaches call pitches reliably, faster, and more discreetly — directly over Bluetooth to a paired watch, or live across the field with Cloud Sessions.
+            </p>
+
+            <div class="hero-cta-group">
+              <div class="store-badges">
+                <a class="store-badge store-badge--light" href="https://apps.apple.com/us/app/coachpitch/id6759991313" target="_blank" rel="noopener noreferrer" aria-label="Download CoachPitch on the Apple App Store">
+                  <span class="store-badge-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.02 1.09.08 2.21-.54 2.88-1.36"/></svg>
+                  </span>
+                  <span class="store-badge-text">
+                    <span class="store-badge-kicker">Download on the</span>
+                    <span class="store-badge-name">App Store</span>
+                  </span>
+                </a>
+                <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.stoxball.coachpitch" target="_blank" rel="noopener noreferrer" aria-label="Get CoachPitch on Google Play">
+                  <span class="store-badge-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.02 1.02 0 0 1-.61-.933V2.747c0-.39.222-.74.61-.933zm11.24 11.24l2.466 2.466-10.975 6.245 8.51-8.71zm3.437-3.436l2.63 1.496c.62.353.62 1.42 0 1.773l-2.63 1.496-2.707-2.707 2.707-2.058zM6.342 2.235l10.975 6.245-2.466 2.466-8.51-8.71z"/></svg>
+                  </span>
+                  <span class="store-badge-text">
+                    <span class="store-badge-kicker">Get it on</span>
+                    <span class="store-badge-name">Google Play</span>
+                  </span>
+                </a>
+              </div>
+
+              <div class="hero-secondary-row">
+                <a href="#cloud-sessions">
+                  New: Explore Cloud Sessions
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+                <span>Available now for Apple Watch &amp; Wear OS</span>
+              </div>
+            </div>
+
+            <div class="hero-pillars">
+              <div class="pillar-card">
                 <strong>Seamless</strong>
-                <span>Pitch signals sent directly to smartwatch. No mobile networks or Wifi necessary.</span>
+                <span>Send signals directly over Bluetooth with no cellular or Wi-Fi required — or add Cloud Sessions over the internet.</span>
               </div>
-              <div class="mini-card">
+              <div class="pillar-card">
                 <strong>Data Driven</strong>
-                <span>Record the result of each pitch. Leverage analytics to support pitch calling</span>
+                <span>Record the outcome of each pitch and leverage pitcher analytics and history to guide pitch calling.</span>
               </div>
-              <div class="mini-card">
+              <div class="pillar-card">
                 <strong>Sustainable</strong>
-                <span>New features and updates for existing devices. No propriety peripherals that become outdated.</span>
+                <span>Ongoing updates for the phones and watches your team already owns. No proprietary hardware that becomes outdated.</span>
               </div>
             </div>
           </div>
 
           <div class="hero-visual">
-            <div class="device-showcase">
-              <div class="showcase-glow"></div>
-              <div class="phone-card glass-panel">
-                <div class="device-label">Coach view</div>
-                <img src="assets/screenshot-phone-coach-view.jpg" alt="CoachPitch phone interface showing pitch calling controls" />
-              </div>
-              <div class="watch-stack">
-                <div class="watch-card glass-panel">
-                  <div class="device-label">Apple Watch</div>
-                  <img src="assets/applewatch.png" alt="CoachPitch Apple Watch catcher view" />
-                </div>
-                <div class="watch-card glass-panel">
-                  <div class="device-label">Wear OS</div>
-                  <img src="assets/pixelwatch.png" alt="CoachPitch Wear OS catcher view" />
+            <div class="hero-stage">
+              <div class="hero-glow" aria-hidden="true"></div>
+
+              <span class="device-tag device-tag--cloud hero-tag-top">
+                <span class="dot" aria-hidden="true"></span>
+                Cloud • Up to 16 Watches
+              </span>
+
+              <div class="iphone-frame hero-phone">
+                <div class="iphone-screen">
+                  <img src="assets/phone-calling-live.png" alt="CoachPitch iPhone coach calling screen showing Catcher View, Changeup selected, 1 ball off plate, quick signals below the grid, and Sent to Cloud status" width="1206" height="2622" />
                 </div>
               </div>
+
+              <div class="hero-watches">
+                <div class="aw-frame hero-watch-aw" aria-label="Apple Watch receiving Changeup pitch signal">
+                  <div class="aw-screen">
+                    <img src="assets/watch-signal-pitch.png" alt="CoachPitch on Apple Watch showing 2 Changeup, 1-2 count, 1 out, mirrored Pitcher View location with off-plate indicator dot" width="416" height="496" />
+                  </div>
+                </div>
+                <div class="wearos-orb hero-watch-wear" aria-label="Wear OS watch receiving Curveball pitch signal">
+                  <img src="assets/wearos-dial.png" alt="CoachPitch on Wear OS round smartwatch showing 6 Curveball, 0-0 count, 2 outs, Pitcher View" width="642" height="642" />
+                </div>
+              </div>
+
+              <span class="device-tag hero-tag-bottom">
+                <span class="dot" aria-hidden="true"></span>
+                Bluetooth Offline Ready
+              </span>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="features" class="content-section">
+      <!-- ECOSYSTEM STRIP -->
+      <div class="compat-strip" aria-label="Platform compatibility">
+        <div class="container compat-row">
+          <span class="compat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg>
+            iPhone &amp; Android Phones
+          </span>
+          <span class="compat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><polyline points="12 10 12 12 13 13"/><path d="m16.13 7.66-.81-4.05a2 2 0 0 0-2-1.61h-2.68a2 2 0 0 0-2 1.61l-.78 4.05"/><path d="m7.88 16.36.8 4a2 2 0 0 0 2 1.61h2.72a2 2 0 0 0 2-1.61l.81-4.05"/></svg>
+            Apple Watch Series 4+, SE &amp; Ultra
+          </span>
+          <span class="compat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 9v3l2 1"/></svg>
+            Wear OS (Galaxy Watch 4+ &amp; Pixel Watch)
+          </span>
+          <span class="compat-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            Optional Cloud Multi-Watch Sync
+          </span>
+        </div>
+      </div>
+
+      <!-- FEATURES -->
+      <section id="features" class="section">
         <div class="container">
           <div class="section-head">
             <div class="eyebrow">Features</div>
@@ -96,132 +236,573 @@
             </p>
           </div>
 
-          <div class="feature-grid">
-            <article class="feature-card glass-panel">
-              <h3>Instant pitch signals</h3>
-              <p>Send pitch calls from the phone to a paired watch in seconds, so coaches and players can move faster without relying on traditional hand signals alone.</p>
+          <div class="features-grid">
+            <article class="feature-card feature-card--wide">
+              <div>
+                <div class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </div>
+                <h3>Instant pitch &amp; quick signals</h3>
+                <p>Send numbered pitch calls, strike-zone locations, off-plate modifiers, and customizable quick signals like Pitch Out and Pick Off in seconds — without relying on traditional hand signs alone.</p>
+              </div>
+              <div class="mini-zone-preview" aria-hidden="true">
+                <span class="mini-zone-cell"></span>
+                <span class="mini-zone-cell"></span>
+                <span class="mini-zone-cell"></span>
+                <span class="mini-zone-cell"></span>
+                <span class="mini-zone-cell"></span>
+                <span class="mini-zone-cell"></span>
+                <span class="mini-zone-cell is-hot"></span>
+                <span class="mini-zone-cell"></span>
+                <span class="mini-zone-cell"></span>
+              </div>
             </article>
-            <article class="feature-card glass-panel">
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+              </div>
               <h3>Cross-platform support</h3>
-              <p>Built for both Apple (iPhone/Apple Watch) and Google (Android/WearOS) ecosystems, giving teams flexibility on device choice.</p>
+              <p>Built for both Apple (iPhone &amp; Apple Watch) and Google (Android &amp; Wear OS) ecosystems. Mix phone and watch platforms freely with Cloud Sessions.</p>
             </article>
-            <article class="feature-card glass-panel">
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+              </div>
               <h3>Clean game workflow</h3>
-              <p>Call pitch type, choose location, and manage context from one modern interface that keeps the focus on execution.</p>
+              <p>Manage count, inning, outs, pitch type, location, and Catcher or Pitcher View from one interface — including wide layouts for foldables and tablets.</p>
             </article>
-            <article class="feature-card glass-panel">
-              <h3>Pitch history</h3>
-              <p>Review prior calls and patterns from a clear historical view to support communication, planning, and in-game awareness.</p>
-            </article>            
-            <article class="feature-card glass-panel">
-              <h3>Bullpen management</h3>
-              <p>Manage each pitcher individually and review statistics on pitches thrown.</p>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+              </div>
+              <h3>Pitch history &amp; export</h3>
+              <p>Review prior calls and location patterns filtered by pitcher, pitch type, or date to support communication, planning, and in-game awareness.</p>
             </article>
-            <article class="feature-card glass-panel">
-              <h3>Accessible</h3>
-              <p>Eliminate expensive proprietary solutions and devices that quickly become outdated and lack ongoing support.</p>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
+              </div>
+              <h3>Bullpen management &amp; stats</h3>
+              <p>Manage each pitcher individually with custom pitch menus and track today or all-time strike percentage, pitch mix, strikeouts, walks, and hits.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>Accessible &amp; sustainable</h3>
+              <p>Eliminate expensive proprietary hardware that breaks, lacks ongoing updates, or locks your team into single-purpose devices.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="how-it-works" class="content-section section-alt">
-        <div class="container how-grid">
-          <div class="section-head left-align">
-            <div class="eyebrow">How it works</div>
-            <h2>From dugout to device in a few taps.</h2>
+      <!-- NEW: CLOUD SESSIONS HIGHLIGHT -->
+      <section id="cloud-sessions" class="cloud-section">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow eyebrow--cloud">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              New · Cloud Sessions
+            </div>
+            <h2>One phone. Any watch.<br />Across the diamond.</h2>
             <p>
-              The CoachPitch flow is designed to be intuitive for the coach and instantly readable for the player wearing the paired watch.
+              Launch a temporary six-digit Cloud Session in Settings to broadcast live pitch calls and quick signals over the internet to up to 16 watches — including Apple Watch and Wear OS at the same time. Direct Bluetooth stays ready whenever you want offline delivery.
             </p>
           </div>
 
-          <div class="steps-list">
-            <article class="step-card glass-panel">
-              <span class="step-number">1</span>
+          <div class="cloud-showcase">
+            <div class="cloud-flow-grid">
+              <!-- Phone Host -->
+              <div class="cloud-step-device">
+                <div class="iphone-frame cloud-phone-frame">
+                  <div class="iphone-screen">
+                    <img src="assets/cloud-phone-session.png" alt="CoachPitch iPhone Settings showing active Cloud Session ID 482915, expiration timer, End Session button, and Catcher View toggle" width="1206" height="2622" loading="lazy" />
+                  </div>
+                </div>
+                <div class="cloud-step-meta">
+                  <span class="cloud-step-pill">Step 1 · Host Phone</span>
+                  <span class="cloud-step-title">Create a 6-digit ID</span>
+                  <span class="cloud-step-caption">Tap Create Session in Settings. Shares seamlessly alongside Bluetooth.</span>
+                </div>
+              </div>
+
+              <!-- Animated Signal Bridge -->
+              <div class="cloud-bridge" aria-hidden="true">
+                <div class="cloud-bridge-node">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+                </div>
+                <div class="cloud-bridge-line">
+                  <span class="cloud-bridge-pulse"></span>
+                </div>
+                <span class="cloud-bridge-label">Live relay<br />up to 16 watches</span>
+              </div>
+
+              <!-- 3-Stage Watch Progression (Real Apple Watch Simulator Screenshots) -->
+              <div class="cloud-watch-trio">
+                <div class="cloud-step-device">
+                  <div class="aw-frame cloud-watch-frame">
+                    <div class="aw-screen">
+                      <img src="assets/watch-cloud-join.png" alt="Apple Watch CoachPitch Cloud Session screen showing 6-digit ID input field and Join button" width="416" height="496" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="cloud-step-meta">
+                    <span class="cloud-step-pill">Step 2 · Swipe Up</span>
+                    <span class="cloud-step-title">Enter session ID</span>
+                    <span class="cloud-step-caption">Swipe up on the watch and type the six-digit code to join — no login needed.</span>
+                  </div>
+                </div>
+
+                <div class="cloud-step-device">
+                  <div class="aw-frame cloud-watch-frame">
+                    <div class="aw-screen">
+                      <img src="assets/watch-cloud-live.png" alt="Apple Watch CoachPitch Cloud Session screen connected live to session 482915 with green Live indicator and Leave Session button" width="416" height="496" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="cloud-step-meta">
+                    <span class="cloud-step-pill cloud-step-pill--live">Connected · Live</span>
+                    <span class="cloud-step-title">Stay synced in real time</span>
+                    <span class="cloud-step-caption">Active stream delivers every call instantly while the watch app stays open.</span>
+                  </div>
+                </div>
+
+                <div class="cloud-step-device">
+                  <div class="aw-frame cloud-watch-frame cloud-watch-frame--featured">
+                    <div class="aw-screen">
+                      <img src="assets/watch-signal-pitch.png" alt="Apple Watch showing live received pitch signal: 2 Changeup, 1-2 count, 1 out, Pitcher View with off-plate dot" width="416" height="496" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="cloud-step-meta">
+                    <span class="cloud-step-pill cloud-step-pill--live">Step 3 · Receive</span>
+                    <span class="cloud-step-title">Glanceable pitch calls</span>
+                    <span class="cloud-step-caption">Long press to flip Catcher or Pitcher View. Off-plate dots keep locations clear.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cloud-benefits-grid">
+            <article class="cloud-benefit">
+              <div class="cloud-benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <h3>No accounts or passwords</h3>
+              <p>No email, contacts, or profiles required. Sessions use a random 6-digit ID and scoped device credentials.</p>
+            </article>
+
+            <article class="cloud-benefit">
+              <div class="cloud-benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6"/><polyline points="12 10 12 12 13 13"/><path d="m16.13 7.66-.81-4.05a2 2 0 0 0-2-1.61h-2.68a2 2 0 0 0-2 1.61l-.78 4.05"/><path d="m7.88 16.36.8 4a2 2 0 0 0 2 1.61h2.72a2 2 0 0 0 2-1.61l.81-4.05"/></svg>
+              </div>
+              <h3>Standalone watch ready</h3>
+              <p>Apple Watch runs independently and connects over Wi-Fi or cellular — ideal for mixing iPhone coaches and Wear OS players too.</p>
+            </article>
+
+            <article class="cloud-benefit">
+              <div class="cloud-benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+              </div>
+              <h3>Smart wake catch-up</h3>
+              <p>If a watch wakes mid-inning, it pulls only the newest signal and automatically discards older stale calls so no one throws the wrong pitch.</p>
+            </article>
+
+            <article class="cloud-benefit">
+              <div class="cloud-benefit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <h3>Auto-expires for privacy</h3>
+              <p>End anytime from Settings, or let it close automatically 1 hour after the last accepted signal. Only the latest signal is cached — never cloud history.</p>
+            </article>
+          </div>
+
+          <div class="compare-grid">
+            <article class="compare-card">
+              <div class="compare-card-head">
+                <h3>Direct Bluetooth</h3>
+                <span class="compare-tag">Included Free</span>
+              </div>
+              <ul class="compare-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  No subscription required
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Works completely offline — no cellular or Wi-Fi needed
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Pairs directly from phone to matching watch ecosystem
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Stays enabled even while a Cloud Session is active
+                </li>
+              </ul>
+            </article>
+
+            <article class="compare-card compare-card--cloud">
+              <div class="compare-card-head">
+                <h3>CoachPitch Cloud</h3>
+                <span class="compare-tag compare-tag--cloud">Optional Monthly</span>
+              </div>
+              <ul class="compare-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Only the host phone subscribes — watches always join free
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Eligible new subscribers may receive a 1-month free trial
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Up to 16 watches per session across Apple Watch &amp; Wear OS
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  Requires internet access on phone and joined watches
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="cloud-footnote">
+            <span>Your app store displays the current monthly price, trial eligibility, billing period, and terms before purchase.</span>
+            <a class="inline-link" href="faq.html#cloud-sessions">
+              Read Cloud Session FAQ
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how-it-works" class="section">
+        <div class="container how-layout">
+          <div>
+            <div class="section-head section-head--left">
+              <div class="eyebrow">How it works</div>
+              <h2>From dugout to device in a few taps.</h2>
+              <p>
+                The CoachPitch flow is intuitive for the coach and instantly readable for the player wearing the watch — whether you are connected over Bluetooth or a Cloud Session.
+              </p>
+            </div>
+            <div class="how-note-card">
+              <strong>Dual delivery built in:</strong> Pair your watch directly over Bluetooth for offline play, create a six-digit Cloud Session in Settings to reach watches over the internet, or run both modes at the same time.
+            </div>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-index">01</span>
               <div>
                 <h3>Setup</h3>
-                <p>Activate your pitcher and configure pitches.</p>
+                <p>Activate your pitcher, customize pitch names and quick signals, and pair via Bluetooth or create a Cloud Session.</p>
               </div>
             </article>
-            <article class="step-card glass-panel">
-              <span class="step-number">2</span>
+            <article class="step-card">
+              <span class="step-index">02</span>
               <div>
                 <h3>Send</h3>
-                <p>Select the pitch and location to send to your player(s)</p>
+                <p>Select the pitch, zone location, and optional off-plate indicator, then send to your player(s) and joined watches.</p>
               </div>
             </article>
-            <article class="step-card glass-panel">
-              <span class="step-number">3</span>
+            <article class="step-card">
+              <span class="step-index">03</span>
               <div>
                 <h3>Receive</h3>
-                <p>Throw the pitch distributed to each player's watch</p>
+                <p>Throw the pitch distributed to each player's watch — displaying pitch number, name, count, outs, and mirrored zone view at a glance.</p>
               </div>
             </article>
-            <article class="step-card glass-panel">
-              <span class="step-number">4</span>
+            <article class="step-card">
+              <span class="step-index">04</span>
               <div>
                 <h3>Repeat</h3>
-                <p>Record the outcome and send the next pitch.</p>
+                <p>Log the pitch outcome to update the count and pitcher stats automatically, then call the next pitch.</p>
               </div>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="screenshots" class="content-section">
+      <!-- SCREENSHOTS -->
+      <section id="screenshots" class="section gallery-section">
         <div class="container">
           <div class="section-head">
             <div class="eyebrow">Screenshots</div>
             <h2>Consistent interface on both Apple and Android ecosystems.</h2>
+            <p>Click any screenshot to inspect it full-size.</p>
           </div>
 
-          <div class="screenshot-grid">
-            <figure class="screenshot-card glass-panel">
-              <img src="assets/screenshot-phone-coach-view.jpg" alt="CoachPitch pitch location and count interface on phone" />
+          <div class="gallery-tabs-wrap">
+            <div class="gallery-tabs" role="tablist" aria-label="Filter screenshots by view">
+              <button class="gallery-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+              <button class="gallery-tab" type="button" role="tab" aria-selected="false" data-filter="phone">Phone App</button>
+              <button class="gallery-tab" type="button" role="tab" aria-selected="false" data-filter="watch">Cloud &amp; Watch</button>
+            </div>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="gallery-card" tabindex="0" data-category="phone" data-title="Coach Calling Screen" data-desc="Count, outs, pitch selection, 3x3 zone grid with off-plate modifier, Catcher View, and Quick Signals below the grid.">
+              <div class="gallery-card-media gallery-card-media--phone">
+                <img src="assets/phone-calling-live.png" alt="CoachPitch phone calling interface with Catcher View, Changeup selected, 1 ball off plate, quick signals, and Send Pitch" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-card-title">Pitch Calling <span class="gallery-card-badge">Phone</span></span>
+                <span class="gallery-card-desc">Live count, zone grid, off-plate calls, and quick signals in one screen.</span>
+              </figcaption>
             </figure>
-            <figure class="screenshot-card glass-panel">
-              <img src="assets/screenshot-phone-pitch-selection.jpg" alt="CoachPitch phone screenshot showing pitch selection screen" />
+
+            <figure class="gallery-card" tabindex="0" data-category="watch" data-title="Active Cloud Session (Host)" data-desc="Create a 6-digit Cloud Session right from Settings. Watches join free and receive signals alongside direct Bluetooth.">
+              <div class="gallery-card-media gallery-card-media--phone gallery-card-media--cloud">
+                <img src="assets/cloud-phone-session.png" alt="CoachPitch Settings showing active Cloud Session ID 482915 with expiration time and End Session button" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-card-title">Cloud Session Host <span class="gallery-card-badge gallery-card-badge--cloud">Cloud</span></span>
+                <span class="gallery-card-desc">One-tap session creation with 6-digit code and 1-hour auto-expiration.</span>
+              </figcaption>
             </figure>
-            <figure class="screenshot-card glass-panel">
-              <img src="assets/features_phone_1.png" alt="CoachPitch phone screenshot showing the main game setup interface" />
+
+            <figure class="gallery-card" tabindex="0" data-category="phone" data-title="Pitcher Analytics" data-desc="Track today or all-time pitch counts, pitch mix percentages, strike percentage, strikeouts, walks, and hits.">
+              <div class="gallery-card-media gallery-card-media--phone">
+                <img src="assets/features_phone_3.png" alt="CoachPitch pitcher analytics sheet showing Chloe #8 pitch mix, strike percentage, walks, and hits" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-card-title">Pitcher Analytics <span class="gallery-card-badge">Phone</span></span>
+                <span class="gallery-card-desc">Pitch mix breakdown, strike %, Ks, walks, and hits per pitcher.</span>
+              </figcaption>
             </figure>
-            <figure class="screenshot-card glass-panel">
-              <img src="assets/features_phone_2.png" alt="CoachPitch phone screenshot showing pitch history" />
+
+            <figure class="gallery-card" tabindex="0" data-category="phone" data-title="Pitch History" data-desc="Filter every recorded pitch by pitcher, pitch type, or date, complete with mini zone-grid thumbnails and export.">
+              <div class="gallery-card-media gallery-card-media--phone">
+                <img src="assets/features_phone_2.png" alt="CoachPitch pitch history log with pitcher, pitch type, and date filters plus location grid previews" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-card-title">Pitch History <span class="gallery-card-badge">Phone</span></span>
+                <span class="gallery-card-desc">Filterable pitch log with location previews and export support.</span>
+              </figcaption>
             </figure>
-            <figure class="screenshot-card glass-panel">
-              <img src="assets/features_phone_3.png" alt="CoachPitch phone screenshot showing live pitch controls" />
+
+            <figure class="gallery-card" tabindex="0" data-category="phone" data-title="Record Pitch Result" data-desc="Quick outcome prompt logs balls, strikes, swings, outs, hits, fouls, and HBPs to advance the count automatically.">
+              <div class="gallery-card-media gallery-card-media--phone">
+                <img src="assets/features_phone_4.png" alt="CoachPitch Record Result modal with Ball, Strike, Swing, Ground, Fly, Pop, Hit, Foul, and HBP buttons" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-card-title">Record Result <span class="gallery-card-badge">Phone</span></span>
+                <span class="gallery-card-desc">One-tap outcome logging updates count, outs, and stats instantly.</span>
+              </figcaption>
             </figure>
-            <figure class="screenshot-card glass-panel">
-              <img src="assets/features_phone_4.png" alt="CoachPitch phone screenshot showing bullpen management" />
+
+            <figure class="gallery-card" tabindex="0" data-category="phone" data-title="Bullpen Management" data-desc="Switch between pitchers mid-game and customize each pitcher's active pitch repertoire independently.">
+              <div class="gallery-card-media gallery-card-media--phone">
+                <img src="assets/screenshot-phone-pitch-selection.jpg" alt="CoachPitch Bullpen screen listing #8 Chloe and #10 Katie active status" loading="lazy" />
+              </div>
+              <figcaption>
+                <span class="gallery-card-title">Bullpen Roster <span class="gallery-card-badge">Phone</span></span>
+                <span class="gallery-card-desc">Manage active pitchers individually with tailored pitch setups.</span>
+              </figcaption>
             </figure>
-            <figure class="screenshot-card screenshot-card-watch glass-panel">
-              <img src="assets/features_watch_1.png" alt="CoachPitch smartwatch screenshot showing pitch controls" />
+
+            <figure class="gallery-card" tabindex="0" data-category="watch" data-title="Apple Watch — Live Cloud Session" data-desc="Watch connected independently to session 482915 with real-time foreground delivery and one-tap Leave Session.">
+              <div class="gallery-card-media gallery-card-media--cloud">
+                <div class="aw-frame gallery-watch-shell">
+                  <div class="aw-screen">
+                    <img src="assets/watch-cloud-live.png" alt="Apple Watch connected live to Cloud Session 482915" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+              <figcaption>
+                <span class="gallery-card-title">Watch Cloud Live <span class="gallery-card-badge gallery-card-badge--cloud">Watch</span></span>
+                <span class="gallery-card-desc">Swipe up from signals to join, monitor live status, or leave anytime.</span>
+              </figcaption>
             </figure>
-            <figure class="screenshot-card screenshot-card-watch glass-panel">
-              <img src="assets/features_watch_2.png" alt="CoachPitch smartwatch screenshot showing the recent pitch menu" />
+
+            <figure class="gallery-card" tabindex="0" data-category="watch" data-title="Apple Watch — Quick Signal" data-desc="Call non-zone plays like Pitch Out, Pick Off, or a custom signal and display them in oversized high-contrast text.">
+              <div class="gallery-card-media gallery-card-media--watch">
+                <div class="aw-frame gallery-watch-shell">
+                  <div class="aw-screen">
+                    <img src="assets/watch-signal-quick.png" alt="Apple Watch displaying Pitch Out quick signal with 1 out and 2-1 count" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+              <figcaption>
+                <span class="gallery-card-title">Quick Signal Alert <span class="gallery-card-badge">Watch</span></span>
+                <span class="gallery-card-desc">Instant high-contrast calls for Pitch Out, Pick Off, or custom plays.</span>
+              </figcaption>
             </figure>
-            <figure class="screenshot-card screenshot-card-watch glass-panel">
-              <img src="assets/features_watch_3.png" alt="CoachPitch smartwatch screenshot showing the watch home interface" />
+
+            <figure class="gallery-card" tabindex="0" data-category="watch" data-title="Wear OS — Pitcher View" data-desc="Round Wear OS layout mirrors the exact same signal hierarchy, count, outs, and 3x3 target grid as Apple Watch.">
+              <div class="gallery-card-media gallery-card-media--watch">
+                <div class="wearos-orb gallery-watch-shell">
+                  <img src="assets/wearos-dial.png" alt="Wear OS smartwatch displaying 6 Curveball, 0-0 count, 2 outs in Pitcher View" loading="lazy" />
+                </div>
+              </div>
+              <figcaption>
+                <span class="gallery-card-title">Wear OS Display <span class="gallery-card-badge">Wear OS</span></span>
+                <span class="gallery-card-desc">Optimized round display for Galaxy Watch 4+ and Google Pixel Watch.</span>
+              </figcaption>
             </figure>
           </div>
         </div>
       </section>
 
+      <!-- COMPATIBILITY & RULES INFO -->
+      <section class="section">
+        <div class="container info-grid">
+          <article class="info-card">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="6"/><polyline points="12 10 12 12 13 13"/><path d="m16.13 7.66-.81-4.05a2 2 0 0 0-2-1.61h-2.68a2 2 0 0 0-2 1.61l-.78 4.05"/><path d="m7.88 16.36.8 4a2 2 0 0 0 2 1.61h2.72a2 2 0 0 0 2-1.61l.81-4.05"/></svg>
+              Compatible Watches
+            </h3>
+            <p>
+              CoachPitch works across modern Apple Watch and Wear OS hardware, with ongoing updates for devices teams already own.
+            </p>
+            <div class="compat-chips">
+              <span class="compat-chip">Apple Watch Series 4 or later</span>
+              <span class="compat-chip">Apple Watch SE</span>
+              <span class="compat-chip">Apple Watch Ultra</span>
+              <span class="compat-chip">Samsung Galaxy Watch 4+</span>
+              <span class="compat-chip">Google Pixel Watch</span>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+              Know Before You Play
+            </h3>
+            <p>
+              Rules for electronic communication vary by league, sanctioning body, age group, tournament, and location. CoachPitch supports one-way coaching signals from phone to watch (watches exchange technical connection requests with the service when using Cloud Sessions). Always confirm with your tournament director or umpire-in-chief before game use.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- DOWNLOAD CTA -->
+      <section id="download" class="cta-section">
+        <div class="container">
+          <div class="cta-banner">
+            <svg class="cta-banner-diamond" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+              <rect x="75" y="75" width="250" height="250" transform="rotate(45 200 200)" stroke="rgba(30,255,105,0.4)" stroke-width="1.5"/>
+              <rect x="120" y="120" width="160" height="160" transform="rotate(45 200 200)" stroke="rgba(98,217,255,0.35)" stroke-width="1.2"/>
+            </svg>
+            <div class="cta-banner-inner">
+              <div class="eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                Available Now
+              </div>
+              <h2>Ready for first pitch?</h2>
+              <p>
+                Download CoachPitch on the Apple App Store or Google Play. Start calling pitches over Bluetooth right away, or activate a Cloud Session whenever you need multi-watch internet delivery.
+              </p>
+              <div class="store-badges">
+                <a class="store-badge store-badge--light" href="https://apps.apple.com/us/app/coachpitch/id6759991313" target="_blank" rel="noopener noreferrer">
+                  <span class="store-badge-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.68-.83 1.14-1.98 1.01-3.13-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3.02 1.09.08 2.21-.54 2.88-1.36"/></svg>
+                  </span>
+                  <span class="store-badge-text">
+                    <span class="store-badge-kicker">Download on the</span>
+                    <span class="store-badge-name">App Store</span>
+                  </span>
+                </a>
+                <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.stoxball.coachpitch" target="_blank" rel="noopener noreferrer">
+                  <span class="store-badge-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a1.02 1.02 0 0 1-.61-.933V2.747c0-.39.222-.74.61-.933zm11.24 11.24l2.466 2.466-10.975 6.245 8.51-8.71zm3.437-3.436l2.63 1.496c.62.353.62 1.42 0 1.773l-2.63 1.496-2.707-2.707 2.707-2.058zM6.342 2.235l10.975 6.245-2.466 2.466-8.51-8.71z"/></svg>
+                  </span>
+                  <span class="store-badge-text">
+                    <span class="store-badge-kicker">Get it on</span>
+                    <span class="store-badge-name">Google Play</span>
+                  </span>
+                </a>
+              </div>
+              <p class="cta-meta">
+                Have questions before your next tournament? Check the <a href="faq.html">FAQ</a> or email <a href="mailto:hello@coachpitch.app">hello@coachpitch.app</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
+    <!-- FOOTER -->
     <footer class="site-footer">
-      <div class="container footer-grid">
-        <div>
-          <div class="footer-brand">CoachPitch</div>
-          <p>Smart pitch communication for modern teams.</p>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand-block">
+            <a class="brand" href="index.html">
+              <span class="brand-mark">
+                <img src="assets/icon_ios-marketing_1024pt@1x.png" alt="" width="40" height="40" />
+              </span>
+              <span class="brand-text-wrap">
+                <span class="brand-text">CoachPitch</span>
+                <span class="brand-subtext">by Stoxball LLC</span>
+              </span>
+            </a>
+            <p>Smart pitch communication for modern baseball and softball teams across iOS, Android, Apple Watch, and Wear OS.</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#cloud-sessions">Cloud Sessions</a></li>
+              <li><a href="#how-it-works">How it works</a></li>
+              <li><a href="#screenshots">Screenshots</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="mailto:hello@coachpitch.app">hello@coachpitch.app</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Get the app</h4>
+            <ul>
+              <li><a href="https://apps.apple.com/us/app/coachpitch/id6759991313" target="_blank" rel="noopener noreferrer">Apple App Store</a></li>
+              <li><a href="https://play.google.com/store/apps/details?id=com.stoxball.coachpitch" target="_blank" rel="noopener noreferrer">Google Play Store</a></li>
+            </ul>
+          </div>
         </div>
-        <div class="footer-links">
-          <a href="faq.html">FAQ</a>
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="mailto:hello@coachpitch.app">Contact</a>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Stoxball LLC. All rights reserved.</span>
+          <span>Apple Watch and App Store are trademarks of Apple Inc. Google Play and Wear OS are trademarks of Google LLC.</span>
         </div>
       </div>
     </footer>
   </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot preview">
+    <button class="lightbox-btn lightbox-close" type="button" aria-label="Close preview">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <button class="lightbox-btn lightbox-prev" type="button" aria-label="Previous screenshot">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <div class="lightbox-inner">
+      <img class="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <strong class="lightbox-title"></strong>
+        <span class="lightbox-desc"></span>
+      </div>
+    </div>
+    <button class="lightbox-btn lightbox-next" type="button" aria-label="Next screenshot">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
